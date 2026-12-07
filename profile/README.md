@@ -22,4 +22,4 @@
 | [WikiVibe Images MCP](https://github.com/wikivibe-dev/wikivibe-images-mcp) | Генерация и редактирование изображений из MCP-совместимых инструментов. |
 | [WikiVibe Code Review](https://github.com/wikivibe-dev/wikivibe-code-review) | Skill для ревью GitHub Pull Request. |
 
-Сообщайте об ошибках и предлагайте изменения в Issues соответствующего открытого репозитория. С продуктами WikiVibe можно познакомиться на [wikivibe.dev](https://wikivibe.dev).
+Сообщайте об ошибках и предлагайте изменения в Issues соответствующего открытого репозитория. С продуктами WikiVibe можно познакомиться на [wikivibe.dev](https://wikivibe.dev). [Общие правила разработки](../CONTRIBUTING.md).
